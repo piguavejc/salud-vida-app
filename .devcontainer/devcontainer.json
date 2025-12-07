@@ -11,7 +11,9 @@
         "amatiasq.sort-imports",
         "mhutchie.git-graph",
         "eamodio.gitlens",
-        "bradlc.vscode-tailwindcss"
+        "bradlc.vscode-tailwindcss",
+        "github.copilot-chat",
+        "expo.vscode-expo-tools"
       ]
     }
   }
